@@ -1,0 +1,113 @@
+.dailywords-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeIn 1s ease-in-out;
+
+  /* NEW: 2 Column Layout */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* Title full width */
+.dailywords-title {
+  grid-column: span 2;
+  text-align: center;
+  font-size: 2.5rem;
+  color: #2e7d32;
+  animation: popIn 0.8s ease;
+}
+
+.dailywords-subtitle {
+  grid-column: span 2;
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.category-section {
+  margin-bottom: 20px;
+  animation: slideUp 0.8s ease;
+  background: transparent;
+}
+
+.category-title {
+  font-size: 1.8rem;
+  color: #1b5e20;
+  margin-bottom: 15px;
+  border-left: 6px solid #4caf50;
+  padding-left: 10px;
+}
+
+.word-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.word-row {
+  background: white;
+  padding: 14px 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.word-row:hover {
+  transform: scale(1.04);
+  background: #c8e6c9;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.eng {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.mar {
+  color: #1565c0;
+}
+
+.sent {
+  color: #555;
+  font-style: italic;
+}
+
+.divider {
+  color: #999;
+}
+
+/* Responsive: 1 column on mobile */
+@media (max-width: 900px) {
+  .dailywords-container {
+    grid-template-columns: 1fr;
+  }
+
+  .dailywords-title,
+  .dailywords-subtitle {
+    grid-column: span 1;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0 }
+  to { transform: translateY(0); opacity: 1 }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.7); opacity: 0 }
+  to { transform: scale(1); opacity: 1 }
+}

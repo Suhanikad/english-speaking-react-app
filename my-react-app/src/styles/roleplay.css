@@ -1,0 +1,106 @@
+.role-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #fff3e0, #e8f5e9);
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.role-container h1 {
+  font-size: 2.5rem;
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.role-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.role-buttons button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #c8e6c9;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.role-buttons .active {
+  background: #2e7d32;
+  color: white;
+}
+
+.role-card {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.situation {
+  font-size: 18px;
+  margin: 15px 0;
+  color: #1b5e20;
+  font-weight: bold;
+}
+
+.dialogue-box {
+  text-align: left;
+  margin-top: 15px;
+  background: #f9fbe7;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.dialogue-box p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.practice-box {
+  margin-top: 25px;
+  background: #e8f5e9;
+  padding: 15px;
+  border-radius: 10px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+/* Chat style role colors using only CSS */
+
+/* Other person (odd lines) */
+.dialogue-box p:nth-child(odd) {
+  background: #e8f5e9;        /* light green */
+  color: #1b5e20;
+  padding: 10px 14px;
+  border-radius: 15px;
+  margin: 8px 0;
+  width: fit-content;
+  max-width: 80%;
+  margin-right: auto;        /* left side */
+  font-weight: bold;
+}
+
+/* You (even lines) */
+.dialogue-box p:nth-child(even) {
+  background: #e3f2fd;        /* light blue */
+  color: #0d47a1;
+  padding: 10px 14px;
+  border-radius: 15px;
+  margin: 8px 0;
+  width: fit-content;
+  max-width: 80%;
+  margin-left: auto;         /* right side */
+  font-weight: bold;
+}

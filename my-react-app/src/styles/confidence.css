@@ -1,0 +1,204 @@
+/* ================= PAGE ================= */
+.confidence-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #f9faf9 0%, #f4f7f4 100%);
+}
+
+/* ================= TITLE ================= */
+.confidence-title {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.confidence-title::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 4px;
+  margin: 10px auto 0;
+  border-radius: 10px;
+  background: linear-gradient(to right, transparent, #4caf50, transparent);
+}
+
+.confidence-subtitle {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #444;
+}
+.confidence-card {
+  border: 4px solid #1b5e20;
+  transition: border-color 0.1s ease, box-shadow 0.1s ease;
+}
+
+.confidence-card:hover {
+  border-color: #0f3d14;
+  box-shadow: 0 0 12px rgba(27, 94, 32, 0.25);
+}
+.confidence-container {
+  border: 8px solid rgba(34, 197, 94, 0.35); /* soft green */
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(34, 197, 94, 0.15);
+}
+.confidence-container:hover {
+  box-shadow: 0 14px 40px rgba(34, 197, 94, 0.25);
+}
+
+
+/* ================= LEVEL SELECTOR ================= */
+.level-selector {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.level-selector button {
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+/* Beginner */
+.level-selector button:nth-child(1) {
+  background: linear-gradient(135deg, #4caf50, #81c784);
+}
+
+/* Intermediate */
+.level-selector button:nth-child(2) {
+  background: linear-gradient(135deg, #2196f3, #64b5f6);
+}
+
+/* Advanced */
+.level-selector button:nth-child(3) {
+  background: linear-gradient(135deg, #ff9800, #ffb74d);
+}
+
+.level-selector button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= GRID (UNCHANGED) ================= */
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .task-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .task-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================= TASK CARD ================= */
+.task-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 22px;
+  padding: 1.8rem;
+
+  /* ✅ GREEN BORDER */
+  border: 2px solid rgba(76, 175, 80, 0.5);
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+
+  animation: floatCard 4s ease-in-out infinite;
+  transition: all 0.4s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* stagger animation */
+.task-card:nth-child(1) { animation-delay: 0s; }
+.task-card:nth-child(2) { animation-delay: 0.6s; }
+.task-card:nth-child(3) { animation-delay: 1.2s; }
+
+.task-card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 22px 45px rgba(76, 175, 80, 0.35);
+}
+
+/* ================= TEXT & EMOJI ORDER ================= */
+
+/* task text FIRST */
+/* task title + emoji on same line */
+.task-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+/* emoji size */
+.task-card h3 span,
+.task-card h3 .emoji {
+  font-size: 28px;
+}
+
+
+/* ================= RECORD BUTTON ================= */
+.record-btn {
+  display: block;
+  margin: 14px auto 0;
+
+  /* ✅ smaller button */
+  padding: 8px 18px;
+  width: auto;
+  /* record button below task */
+
+  margin-top: 14px;
+  align-self: center;
+
+
+
+  border-radius: 8px;
+  font-weight: 600;
+  background: transparent;
+
+  /* ✅ green border */
+  border: 2px solid #4caf50;
+  color: #2e7d32;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.record-btn:hover {
+  background: #4caf50;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(76, 175, 80, 0.35);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes floatCard {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+/* center confidence progress bar */
+.confidence-meter {
+  display: flex;
+  justify-content: center;
+  margin: 30px auto;
+}

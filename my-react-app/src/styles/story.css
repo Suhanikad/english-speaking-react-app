@@ -1,0 +1,71 @@
+.story-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #f0fff4, #e6fffa);
+}
+
+.story-heading {
+  text-align: center;
+  font-size: 36px;
+  color: #14532d;
+  margin-bottom: 20px;
+}
+
+.story-main-image {
+  width: 100%;
+  max-width: 1200px;
+  height: 300px;         /* Increased height slightly */
+  object-fit: cover;
+  object-position: top center;  /* Keeps face neat & visible */
+  border-radius: 18px;
+  display: block;
+  margin: 0 auto 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+.story-full-content {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.story-paragraph {
+  padding: 20px;
+  border-radius: 16px;
+  line-height: 1.7;
+  transition: transform 0.3s ease;
+}
+
+.story-paragraph:hover {
+  transform: translateY(-5px);
+}
+
+.story-paragraph h2 {
+  margin-bottom: 10px;
+  color: #166534;
+}
+
+.english {
+  background: #ffffff;
+}
+
+.marathi {
+  background: #dcfce7;
+}
+
+.story-moral {
+  max-width: 900px;
+  margin: 40px auto 0;
+  padding: 20px;
+  text-align: center;
+  font-size: 20px;
+  background: #22c55e;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}

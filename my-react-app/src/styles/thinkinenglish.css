@@ -1,0 +1,113 @@
+.think-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.think-container h1 {
+  color: #2e7d32;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.level-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.level-buttons button {
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: none;
+  background: #c8e6c9;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.level-buttons .active {
+  background: #2e7d32;
+  color: white;
+}
+
+.sentence-card {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.marathi {
+  font-size: 22px;
+  margin: 15px 0;
+  color: #1b5e20;
+  font-weight: bold;
+}
+
+.sentence-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #2e7d32;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  background: #1b5e20;
+}
+
+.answer-box {
+  margin-top: 20px;
+  background: #e8f5e9;
+  padding: 15px;
+  border-radius: 10px;
+  color: #2e7d32;
+  font-size: 20px;
+}
+.success {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 2px solid #2e7d32;
+}
+
+.error {
+  background: #ffebee;
+  color: #08ad1e;
+  border: 4px solid #07a01b;
+}
+
+.answer-box span {
+  display: block;
+  margin-top: 8px;
+  font-size: 16px;
+  color: #555;
+}
